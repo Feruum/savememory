@@ -1,0 +1,21 @@
+{
+  "name": "memory-game",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "portable": "node scripts/portable.mjs",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "dependencies": {
+    "@fontsource/press-start-2p": "^5.2.5",
+    "@fontsource/ibm-plex-sans": "^5.2.5",
+    "phaser": "3.90.0"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3",
+    "vite": "7.3.2"
+  }
+}

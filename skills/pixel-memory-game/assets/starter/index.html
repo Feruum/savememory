@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="theme-color" content="#141842">
+<title>12 месяцев вместе · Роман и Анна</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 11 9'%3E%3Cpath fill='%23ff809f' d='M1 1h1V0h2v1h1v1h1V1h1V0h2v1h1v4H9v1H8v1H7v1H6v1H5V8H4V7H3V6H2V5H1z'/%3E%3C/svg%3E">
+<link rel="preload" as="image" href="./art/cover.png">
+<link rel="stylesheet" href="./src/style.css">
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+<symbol id="heart" viewBox="0 0 13 12"><path fill="#fc597e" d="M0 2h1V1h1V0h3v1h1v1h1V1h1V0h3v1h1v1h1v4h-1v1h-1v1h-1v1H9v1H8v1H7v1H6v-1H5v-1H4V9H3V8H2V7H1V6H0Z"/><path fill="#ffb6b4" d="M1 2h1V1h3v1H3v1H2v2H1zM8 1h3v1H8z"/><path fill="#fff2ce" d="M2 2h2v1H3v1H2z"/><path fill="#c73768" d="M12 3h1v3h-1v1h-1v1h-1v1H9v1H8v1H7v1H6v-1H5v-1h2V9h1V8h1V7h1V6h1V5h1z"/></symbol>
+<symbol id="speaker" viewBox="0 0 20 20"><path d="M1 7h4V6h1V5h1V4h1V3h2v14H8v-1H7v-1H6v-1H5v-1H1zm11 0h2v1h1v4h-1v1h-2v-2h1V9h-1zm2-4h2v1h1v1h1v2h1v6h-1v2h-1v1h-1v1h-2v-2h1v-1h1v-2h1V8h-1V6h-1V5h-1z"/></symbol>
+<symbol id="muted" viewBox="0 0 20 20"><path d="M1 7h4V6h1V5h1V4h1V3h2v14H8v-1H7v-1H6v-1H5v-1H1zm11 0h2v2h2V7h2v2h-2v2h2v2h-2v-2h-2v2h-2v-2h2V9h-2z"/></symbol>
+<symbol id="expand" viewBox="0 0 20 20"><path d="M2 2h6v2H4v4H2zm16 0v6h-2V4h-4V2zM2 18v-6h2v4h4v2zm16 0h-6v-2h4v-4h2z"/></symbol>
+<symbol id="pause" viewBox="0 0 20 20"><path d="M4 3h4v14H4zm8 0h4v14h-4z"/></symbol>
+<symbol id="play" viewBox="0 0 14 14"><path d="M2 0h2v1h2v1h1v1h2v1h1v1h2v1h1v2h-1v1h-2v1H9v1H7v1H6v1H4v1H2z"/></symbol>
+<symbol id="pad" viewBox="0 0 22 16"><path fill-rule="evenodd" d="M4 1h14v1h2v2h1v4h1v6h-1v1h-4v-1h-1v-1h-1v-1H7v1H6v1H5v1H1v-1H0V8h1V4h1V2h2zm1 2H4v2H3v4H2v4h2v-1h1v-1h1v-1h10v1h1v1h1v1h2V9h-1V5h-1V3zM6 4h2v2h2v2H8v2H6V8H4V6h2zm7 3h2v2h-2zm3-2h2v2h-2z"/></symbol>
+<symbol id="star" viewBox="0 0 13 13"><path d="M6 0h1v3h1v2h2v1h3v1h-3v1H8v2H7v3H6v-3H5V8H3V7H0V6h3V5h2V3h1z"/></symbol>
+</defs></svg>
+<main>
+<section id="cover">
+<div class="art"></div>
+<div id="petals" aria-hidden="true"></div>
+<div class="intro">
+  <div class="names">Роман <svg><use href="#heart"/></svg> Анна</div>
+  <h1>12 месяцев<span>вместе</span></h1>
+  <div class="actions">
+    <button class="pixel primary" id="start"><svg><use href="#play"/></svg><span>Начать игру</span></button>
+    <button class="pixel" id="help"><svg><use href="#pad"/></svg>Управление</button>
+  </div>
+</div>
+</section>
+<section id="chapter" hidden>
+  <div id="world" role="img" aria-label="Анна и Роман на набережной у остановки"></div>
+  <div id="chapterName"><small>ГЛАВА 01</small>Последний автобус</div>
+  <div id="hud" aria-live="polite"></div>
+  <div id="notes" hidden></div>
+  <div id="foot"></div>
+</section>
+<div id="tools">
+  <button id="sound" class="icon" aria-label="Выключить звук"><svg><use href="#speaker"/></svg></button>
+  <button id="full" class="icon" aria-label="На весь экран"><svg><use href="#expand"/></svg></button>
+  <button id="pauseBtn" class="icon" aria-label="Пауза" hidden><svg><use href="#pause"/></svg></button>
+</div>
+<dialog id="modal" aria-labelledby="modalTitle"></dialog>
+</main>
+<script type="module" src="./src/main.ts"></script>
+</body></html>
