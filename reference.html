@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#16132a">
+<title>Мини-игры · 12 месяцев вместе</title>
+<link rel="stylesheet" href="./src/reference/gallery.css">
+</head>
+<body>
+<main class="reference-gallery">
+  <header class="reference-nav"><a href="./arcade.html">← Аркадная лаборатория</a><a href="./index.html">К истории</a></header>
+  <section id="catalog" aria-labelledby="catalogTitle">
+    <p class="eyebrow">12 МЕСЯЦЕВ ВМЕСТЕ · АРКАДНАЯ ЛАБОРАТОРИЯ</p>
+    <h1 id="catalogTitle">Мини-игры</h1>
+    <p id="summary">Выбери игру. Каждую можно пройти отдельно.</p>
+    <div class="reference-tools">
+      <button id="randomGame" type="button">🎲 Случайная</button>
+      <button id="continueGame" type="button" hidden>Последняя игра</button>
+      <p id="progressSummary" aria-live="polite"></p>
+    </div>
+    <div class="reference-filter">
+      <div id="scope" role="group" aria-label="Подборка игр">
+        <button type="button" data-filter="all" aria-pressed="true">Все</button>
+        <button type="button" data-filter="original" aria-pressed="false">Из записи</button>
+        <button type="button" data-filter="new" aria-pressed="false">Новые</button>
+        <button type="button" data-filter="favorites" aria-pressed="false">Избранное</button>
+      </div>
+      <label>Поиск <input id="gameSearch" type="search" placeholder="Например, фотобудка" autocomplete="off"></label>
+    </div>
+    <p id="noMatches" hidden>Игр не найдено.</p>
+    <div id="gameGrid" class="reference-grid"></div>
+  </section>
+  <section id="gameView" class="reference-view" hidden aria-labelledby="gameName">
+    <div class="reference-actions">
+      <button id="toCatalog" type="button" aria-label="Все игры"><span aria-hidden="true">←</span> <span class="reference-long-label">Все игры</span><span class="reference-short-label">Игры</span></button>
+      <button id="previous" type="button" aria-label="Предыдущая игра">‹</button>
+      <button id="next" type="button" aria-label="Следующая игра">›</button>
+      <button id="restart" type="button" aria-label="Заново"><span class="reference-long-label" aria-hidden="true">↻ </span>Заново</button>
+      <button id="gameFavorite" type="button" aria-label="В избранное" aria-pressed="false"><span id="favoriteIcon" aria-hidden="true">☆</span><span id="favoriteLabel" class="reference-long-label"> В избранное</span></button>
+    </div>
+    <p id="gameNumber" class="eyebrow"></p>
+    <h2 id="gameName" tabindex="-1"></h2>
+    <p id="gameHow"></p>
+    <div id="gameStage" class="reference-stage"></div>
+    <p id="gameResult" class="reference-result" role="status"></p>
+  </section>
+</main>
+<script type="module" src="./src/reference/gallery.ts"></script>
+</body>
+</html>
